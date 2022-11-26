@@ -15,7 +15,7 @@ Yo como usuario del sistema necesito registrar los servidores,pc's, virtuales o 
 - HU1T1 Crear tabla de servidores
 - HU1T2 Crear formulario para CRUD
 
-## HU01 Registro de Servicios
+## HU03 Registro de Servicios
 ### Contexto:
 Yo como usuario del sistema necesito dar de alta los servicios que se ejecutan en cada servidor; por ejemplo servicio de Base de Datos, Servidor Web, etc. Permitiendo registrar usuario y contraseña de administración de cada servicio, asi como la url (ip) y puerto por el que brindan los servicios.
 
